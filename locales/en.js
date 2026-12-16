@@ -184,3 +184,8 @@ window.portfolioLocales.en = {
   "Centraliser les candidatures et extraire les informations des CV avec un LLM. Le matching sémantique et le suivi des entretiens assistent les recruteurs. La plateforme associe FastAPI, React et PostgreSQL.": "Centralise applications and extract CV information using an LLM. Semantic matching and interview tracking assist recruiters. The platform combines FastAPI, React and PostgreSQL.",
   "Changer de langue": "Passer en français"
 };
+
+window.portfolioLocales.en["Code source privé"]="Private source code";
+window.portfolioLocales.en["Application Android de quiz avec tableaux de bord, profils et vidéos pédagogiques. Le code disponible utilise Java, des vues XML, Firebase et Media3."]="Native Android quiz application with dashboards, profiles and learning videos. The available source uses Java, XML views, Firebase and Media3.";
+window.portfolioLocales.en["Application Flutter avec profils enfants, calendrier vaccinal, notifications locales et suivi de croissance. Cette version utilise Provider et SQLite ; son code source est privé."]="Flutter application with child profiles, a vaccination calendar, local notifications and growth tracking. This version uses Provider and SQLite; its source is private.";
+window.portfolioLocales.en["Une vitrine de joaillerie avec collections, fiches produits, filtres et panier côté client. Le dépôt contient une interface Next.js et TypeScript ; aucun backend Spring Boot n’y est inclus."]="A jewelry storefront with collections, product pages, filters and a client-side cart. The repository contains a Next.js and TypeScript frontend; no Spring Boot backend is included.";

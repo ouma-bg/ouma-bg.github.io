@@ -1,4 +1,4 @@
-// Correspondances LinkedIn confirmées par Oumaima.
+// Project descriptions aligned with inspected repository sources.
 const portfolioProjects = [
   {
     "id": "trustguard",
@@ -24,16 +24,14 @@ const portfolioProjects = [
     "id": "aurelia",
     "name": "Aurélia",
     "category": "Web",
-    "description": "Une boutique de haute joaillerie avec catalogue filtrable, panier et suivi des commandes. L’interface Next.js et TypeScript communique avec une API Spring Boot et une base MySQL.",
+    "description": "Une vitrine de joaillerie avec collections, fiches produits, filtres et panier côté client. Le dépôt contient une interface Next.js et TypeScript ; aucun backend Spring Boot n’y est inclus.",
     "image": "assets/project-covers/aurelia.png",
     "technologies": [
       "Next.js 14",
       "TypeScript",
+      "React",
       "Tailwind CSS",
-      "Framer Motion",
-      "Spring Boot",
-      "MySQL",
-      "Leaflet"
+      "Framer Motion"
     ],
     "github": "https://github.com/ouma-bg/aurelia-jewelry",
     "source": "https://ouma-bg.github.io/",
@@ -54,7 +52,8 @@ const portfolioProjects = [
     ],
     "github": "https://github.com/ouma-bg/ensaj-chatbot-streamlit",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/eejJvd4Y"
+    "linkedinPostUrl": "https://lnkd.in/p/eejJvd4Y",
+    "sourceVisibility": "private"
   },
   {
     "id": "attendance",
@@ -70,7 +69,8 @@ const portfolioProjects = [
     ],
     "github": "https://github.com/ouma-bg/AttendanceApp",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/eD5X9YAc"
+    "linkedinPostUrl": "https://lnkd.in/p/eD5X9YAc",
+    "sourceVisibility": "private"
   },
   {
     "id": "cineai",
@@ -110,35 +110,43 @@ const portfolioProjects = [
     ],
     "github": "https://github.com/ouma-bg/pneumonia-detection-fastapi",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/eR6MHS2N"
+    "linkedinPostUrl": "https://lnkd.in/p/eR6MHS2N",
+    "sourceVisibility": "private"
   },
   {
     "id": "quiz",
     "name": "QuizApp",
     "category": "Mobile",
-    "description": "Une application mobile de quiz pour apprendre le permis de conduire. Elle propose une progression par niveaux et des statistiques. Son interface est développée avec React Native et JavaScript.",
+    "description": "Application Android de quiz avec tableaux de bord, profils et vidéos pédagogiques. Le code disponible utilise Java, des vues XML, Firebase et Media3.",
     "image": "assets/project-covers/driveiq.png",
     "technologies": [
-      "React Native",
-      "JavaScript"
+      "Java",
+      "Android",
+      "XML",
+      "Firebase",
+      "Media3"
     ],
     "github": "https://github.com/ouma-bg/QuizApp_isic2_oumaima2-",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/epTyMZQM"
+    "linkedinPostUrl": "https://lnkd.in/p/epTyMZQM",
+    "sourceVisibility": "private"
   },
   {
     "id": "vaccination",
     "name": "Vaccination Reminder",
     "category": "Mobile",
-    "description": "Une application mobile pour organiser le suivi vaccinal. Elle propose quatre profils et des rappels automatisés. Le développement repose sur Flutter et Dart pour construire l’interface mobile.",
+    "description": "Application Flutter avec profils enfants, calendrier vaccinal, notifications locales et suivi de croissance. Cette version utilise Provider et SQLite ; son code source est privé.",
     "image": "assets/project-covers/vaccination-reminder.png",
     "technologies": [
       "Flutter",
-      "Dart"
+      "Dart",
+      "Provider",
+      "SQLite"
     ],
-    "github": "https://github.com/ouma-bg/vaccination_reminder_app",
+    "github": "https://github.com/ouma-bg/vaccination_reminder_app_version_modifi-",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/eYgVCSUe"
+    "linkedinPostUrl": "https://lnkd.in/p/eYgVCSUe",
+    "sourceVisibility": "private"
   },
   {
     "id": "waqt",
@@ -153,7 +161,8 @@ const portfolioProjects = [
     ],
     "github": "https://github.com/ouma-bg/waqt-al-khayr-backend",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/echRi25t"
+    "linkedinPostUrl": "https://lnkd.in/p/echRi25t",
+    "sourceVisibility": "private"
   },
   {
     "id": "events",
@@ -188,8 +197,8 @@ const portfolioProjects = [
       "PostgreSQL",
       "Tailwind CSS"
     ],
-    "github": "https://github.com/wijdanelamsaadi-commits/talents-associate-ai-recruitment",
-    "source": "https://github.com/wijdanelamsaadi-commits/talents-associate-ai-recruitment",
+    "github": "https://github.com/ouma-bg/talents-associate-ai-recruitment",
+    "source": "https://github.com/ouma-bg/talents-associate-ai-recruitment",
     "linkedinPostUrl": "https://lnkd.in/p/eXwDq4Qw"
   }
 ];
