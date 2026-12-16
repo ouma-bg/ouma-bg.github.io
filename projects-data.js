@@ -41,14 +41,14 @@ const portfolioProjects = [
     "id": "chatbot",
     "name": "Chatbot IA ENSA",
     "category": "IA & Data",
-    "description": "Un assistant dédié aux étudiants de l’ENSA El Jadida. Il répond à partir de documents officiels, grâce à une recherche RAG et un modèle de langage local, dans une interface Streamlit.",
+    "description": "Assistant étudiant avec import de documents, recherche de passages dans ChromaDB et réponses via Ollama. Le dépôt Streamlit est une application RAG en un seul fichier.",
     "image": "assets/project-covers/ensaj-ai-assistant-pro.png",
     "technologies": [
       "Python",
       "Streamlit",
       "RAG",
-      "LLM",
-      "Agentic AI"
+      "ChromaDB",
+      "Ollama"
     ],
     "github": "https://github.com/ouma-bg/ensaj-chatbot-streamlit",
     "source": "https://ouma-bg.github.io/",
@@ -59,13 +59,15 @@ const portfolioProjects = [
     "id": "attendance",
     "name": "AttendanceApp",
     "category": "IA & Data",
-    "description": "Simplifier le pointage et le suivi des présences. L’application combine reconnaissance faciale et vérification GPS. Firebase et TensorFlow Lite complètent les technologies de ce projet biométrique.",
+    "description": "Application Android de suivi des présences avec contrôle GPS, CameraX et classification TensorFlow Lite. Firebase centralise les profils, les absences et les justificatifs.",
     "image": "assets/project-covers/smart-attendance.png",
     "technologies": [
-      "FaceNet",
+      "Java",
+      "Android",
       "GPS",
       "Firebase",
-      "TensorFlow Lite"
+      "TensorFlow Lite",
+      "CameraX"
     ],
     "github": "https://github.com/ouma-bg/AttendanceApp",
     "source": "https://ouma-bg.github.io/",
