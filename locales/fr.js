@@ -184,12 +184,3 @@ window.portfolioLocales.fr = {
   "Centraliser les candidatures et extraire les informations des CV avec un LLM. Le matching sémantique et le suivi des entretiens assistent les recruteurs. La plateforme associe FastAPI, React et PostgreSQL.": "Centraliser les candidatures et extraire les informations des CV avec un LLM. Le matching sémantique et le suivi des entretiens assistent les recruteurs. La plateforme associe FastAPI, React et PostgreSQL.",
   "Changer de langue": "Switch to English"
 };
-
-window.portfolioLocales.fr["Code source privé"]="Code source privé";
-window.portfolioLocales.fr["Application Android de quiz avec tableaux de bord, profils et vidéos pédagogiques. Le code disponible utilise Java, des vues XML, Firebase et Media3."]="Application Android de quiz avec tableaux de bord, profils et vidéos pédagogiques. Le code disponible utilise Java, des vues XML, Firebase et Media3.";
-window.portfolioLocales.fr["Application Flutter avec profils enfants, calendrier vaccinal, notifications locales et suivi de croissance. Cette version utilise Provider et SQLite ; son code source est privé."]="Application Flutter avec profils enfants, calendrier vaccinal, notifications locales et suivi de croissance. Cette version utilise Provider et SQLite ; son code source est privé.";
-window.portfolioLocales.fr["Une vitrine de joaillerie avec collections, fiches produits, filtres et panier côté client. Le dépôt contient une interface Next.js et TypeScript ; aucun backend Spring Boot n’y est inclus."]="Une vitrine de joaillerie avec collections, fiches produits, filtres et panier côté client. Le dépôt contient une interface Next.js et TypeScript ; aucun backend Spring Boot n’y est inclus.";
-
-window.portfolioLocales.fr["Assistant étudiant avec import de documents, recherche de passages dans ChromaDB et réponses via Ollama. Le dépôt Streamlit est une application RAG en un seul fichier."]="Assistant étudiant avec import de documents, recherche de passages dans ChromaDB et réponses via Ollama. Le dépôt Streamlit est une application RAG en un seul fichier.";
-
-window.portfolioLocales.fr["Application Android de suivi des présences avec contrôle GPS, CameraX et classification TensorFlow Lite. Firebase centralise les profils, les absences et les justificatifs."]="Application Android de suivi des présences avec contrôle GPS, CameraX et classification TensorFlow Lite. Firebase centralise les profils, les absences et les justificatifs.";

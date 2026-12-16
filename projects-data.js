@@ -1,4 +1,4 @@
-// Project descriptions aligned with inspected repository sources.
+// Correspondances LinkedIn confirmées par Oumaima.
 const portfolioProjects = [
   {
     "id": "trustguard",
@@ -24,14 +24,16 @@ const portfolioProjects = [
     "id": "aurelia",
     "name": "Aurélia",
     "category": "Web",
-    "description": "Une vitrine de joaillerie avec collections, fiches produits, filtres et panier côté client. Le dépôt contient une interface Next.js et TypeScript ; aucun backend Spring Boot n’y est inclus.",
+    "description": "Une boutique de haute joaillerie avec catalogue filtrable, panier et suivi des commandes. L’interface Next.js et TypeScript communique avec une API Spring Boot et une base MySQL.",
     "image": "assets/project-covers/aurelia.png",
     "technologies": [
       "Next.js 14",
       "TypeScript",
-      "React",
       "Tailwind CSS",
-      "Framer Motion"
+      "Framer Motion",
+      "Spring Boot",
+      "MySQL",
+      "Leaflet"
     ],
     "github": "https://github.com/ouma-bg/aurelia-jewelry",
     "source": "https://ouma-bg.github.io/",
@@ -41,38 +43,34 @@ const portfolioProjects = [
     "id": "chatbot",
     "name": "Chatbot IA ENSA",
     "category": "IA & Data",
-    "description": "Assistant étudiant avec import de documents, recherche de passages dans ChromaDB et réponses via Ollama. Le dépôt Streamlit est une application RAG en un seul fichier.",
+    "description": "Un assistant dédié aux étudiants de l’ENSA El Jadida. Il répond à partir de documents officiels, grâce à une recherche RAG et un modèle de langage local, dans une interface Streamlit.",
     "image": "assets/project-covers/ensaj-ai-assistant-pro.png",
     "technologies": [
       "Python",
       "Streamlit",
       "RAG",
-      "ChromaDB",
-      "Ollama"
+      "LLM",
+      "Agentic AI"
     ],
     "github": "https://github.com/ouma-bg/ensaj-chatbot-streamlit",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/eejJvd4Y",
-    "sourceVisibility": "private"
+    "linkedinPostUrl": "https://lnkd.in/p/eejJvd4Y"
   },
   {
     "id": "attendance",
     "name": "AttendanceApp",
     "category": "IA & Data",
-    "description": "Application Android de suivi des présences avec contrôle GPS, CameraX et classification TensorFlow Lite. Firebase centralise les profils, les absences et les justificatifs.",
+    "description": "Simplifier le pointage et le suivi des présences. L’application combine reconnaissance faciale et vérification GPS. Firebase et TensorFlow Lite complètent les technologies de ce projet biométrique.",
     "image": "assets/project-covers/smart-attendance.png",
     "technologies": [
-      "Java",
-      "Android",
+      "FaceNet",
       "GPS",
       "Firebase",
-      "TensorFlow Lite",
-      "CameraX"
+      "TensorFlow Lite"
     ],
     "github": "https://github.com/ouma-bg/AttendanceApp",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/eD5X9YAc",
-    "sourceVisibility": "private"
+    "linkedinPostUrl": "https://lnkd.in/p/eD5X9YAc"
   },
   {
     "id": "cineai",
@@ -112,43 +110,35 @@ const portfolioProjects = [
     ],
     "github": "https://github.com/ouma-bg/pneumonia-detection-fastapi",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/eR6MHS2N",
-    "sourceVisibility": "private"
+    "linkedinPostUrl": "https://lnkd.in/p/eR6MHS2N"
   },
   {
     "id": "quiz",
     "name": "QuizApp",
     "category": "Mobile",
-    "description": "Application Android de quiz avec tableaux de bord, profils et vidéos pédagogiques. Le code disponible utilise Java, des vues XML, Firebase et Media3.",
+    "description": "Une application mobile de quiz pour apprendre le permis de conduire. Elle propose une progression par niveaux et des statistiques. Son interface est développée avec React Native et JavaScript.",
     "image": "assets/project-covers/driveiq.png",
     "technologies": [
-      "Java",
-      "Android",
-      "XML",
-      "Firebase",
-      "Media3"
+      "React Native",
+      "JavaScript"
     ],
     "github": "https://github.com/ouma-bg/QuizApp_isic2_oumaima2-",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/epTyMZQM",
-    "sourceVisibility": "private"
+    "linkedinPostUrl": "https://lnkd.in/p/epTyMZQM"
   },
   {
     "id": "vaccination",
     "name": "Vaccination Reminder",
     "category": "Mobile",
-    "description": "Application Flutter avec profils enfants, calendrier vaccinal, notifications locales et suivi de croissance. Cette version utilise Provider et SQLite ; son code source est privé.",
+    "description": "Une application mobile pour organiser le suivi vaccinal. Elle propose quatre profils et des rappels automatisés. Le développement repose sur Flutter et Dart pour construire l’interface mobile.",
     "image": "assets/project-covers/vaccination-reminder.png",
     "technologies": [
       "Flutter",
-      "Dart",
-      "Provider",
-      "SQLite"
+      "Dart"
     ],
-    "github": "https://github.com/ouma-bg/vaccination_reminder_app_version_modifi-",
+    "github": "https://github.com/ouma-bg/vaccination_reminder_app",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/eYgVCSUe",
-    "sourceVisibility": "private"
+    "linkedinPostUrl": "https://lnkd.in/p/eYgVCSUe"
   },
   {
     "id": "waqt",
@@ -163,8 +153,7 @@ const portfolioProjects = [
     ],
     "github": "https://github.com/ouma-bg/waqt-al-khayr-backend",
     "source": "https://ouma-bg.github.io/",
-    "linkedinPostUrl": "https://lnkd.in/p/echRi25t",
-    "sourceVisibility": "private"
+    "linkedinPostUrl": "https://lnkd.in/p/echRi25t"
   },
   {
     "id": "events",
@@ -199,8 +188,8 @@ const portfolioProjects = [
       "PostgreSQL",
       "Tailwind CSS"
     ],
-    "github": "https://github.com/ouma-bg/talents-associate-ai-recruitment",
-    "source": "https://github.com/ouma-bg/talents-associate-ai-recruitment",
+    "github": "https://github.com/wijdanelamsaadi-commits/talents-associate-ai-recruitment",
+    "source": "https://github.com/wijdanelamsaadi-commits/talents-associate-ai-recruitment",
     "linkedinPostUrl": "https://lnkd.in/p/eXwDq4Qw"
   }
 ];
