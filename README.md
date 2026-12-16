@@ -34,3 +34,7 @@ GitHub Pages uses the existing workflow on `main`. The build publishes `dist/`, 
 ## Content integrity
 
 Keep personal facts, experience and badges tied to the existing portfolio evidence. AWS training badges are not professional AWS certifications. The photograph and previously published CV are preserved. Do not add candidate data, local credentials or unapproved personal documents.
+
+## Visual identity
+
+The PFE 2027 identity uses violet, lavender and midnight blue in `identity-2027.css`. The original professional portrait is `assets/oumaima-baghadi.jpeg`; its bytes and square proportions are preserved. Projects use a responsive card grid with clickable covers; private source links are replaced by the existing public demonstration links.

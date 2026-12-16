@@ -30,14 +30,14 @@ const skillsContext={};vm.runInNewContext(fs.readFileSync('skills-data.js','utf8
 const badgesContext={};vm.runInNewContext(fs.readFileSync('certifications-data.js','utf8')+';this.badges=portfolioBadges;',badgesContext);if(badgesContext.badges.length!==7)throw new Error('Expected seven badges');for(const badge of badgesContext.badges){if(!fs.existsSync(badge.image))throw new Error('Missing badge image');if(!/^https:\/\/www.credly.com\/badges\/[a-f0-9-]+$/.test(badge.link))throw new Error('Invalid Credly badge link');}
 const output = path.join(__dirname,'dist');
 fs.mkdirSync(output,{recursive:true});
-for(const file of ['i18n.js','config.js','theme.js','index.html','home.css','home-components.js','skills.js','skills-data.js','skill-logos.js','projects-data.js','projects.js','certifications-data.js','certifications.js','experiences-data.js','experiences.js','contact.js']) fs.copyFileSync(file,path.join(output,file));
+for(const file of ['i18n.js','config.js','theme.js','index.html','home.css','identity-2027.css','home-components.js','skills.js','skills-data.js','skill-logos.js','projects-data.js','projects.js','certifications-data.js','certifications.js','experiences-data.js','experiences.js','contact.js']) fs.copyFileSync(file,path.join(output,file));
 fs.cpSync('locales',path.join(output,'locales'),{recursive:true});
 // Publish runtime assets only, not screenshots, old CVs or working documents.
 fs.mkdirSync(path.join(output,'assets'),{recursive:true});
 for(const directory of ['badges','companies','project-covers','skill-logos']) {
  fs.cpSync(path.join('assets',directory),path.join(output,'assets',directory),{recursive:true});
 }
-for(const asset of ['oumaima-haute-resolution.png','oumaima-original.png','ensa-original.png','portfolio-inter.woff2','material-design.svg','CV_Oumaima_Baghadi.pdf','QR_Portfolio_Oumaima_Baghadi.svg','QR_Portfolio_Oumaima_Baghadi.png']) {
+for(const asset of ['oumaima-haute-resolution.png','oumaima-original.png','oumaima-baghadi.jpeg','ensa-original.png','portfolio-inter.woff2','material-design.svg','CV_Oumaima_Baghadi.pdf','QR_Portfolio_Oumaima_Baghadi.svg','QR_Portfolio_Oumaima_Baghadi.png']) {
  fs.copyFileSync(path.join('assets',asset),path.join(output,'assets',asset));
 }
 const configContext={};vm.runInNewContext(fs.readFileSync('config.js','utf8')+';this.config=portfolioConfig;',configContext);
